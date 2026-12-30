@@ -17,7 +17,7 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
-    "ajv": "^8.20.0",
-    "tsx": "^4.23.15"
+    "ajv": "^8.21.0",
+    "tsx": "^4.23.16"
   }
 }
